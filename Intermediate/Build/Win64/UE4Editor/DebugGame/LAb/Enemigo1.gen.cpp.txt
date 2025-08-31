@@ -1,0 +1,7 @@
+D:\SIS457\LAb\Intermediate\Build\Win64\UE4Editor\DebugGame\LAb\Definitions.LAb.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/GeneratedCppIncludes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/MetaData.h
+D:\SIS457\LAb\Source\LAb/Enemigo1.h
+D:\SIS457\LAb\Source\LAb\Enemigo.h
+D:\SIS457\LAb\Intermediate\Build\Win64\UE4Editor\Inc\LAb\Enemigo.generated.h
+D:\SIS457\LAb\Intermediate\Build\Win64\UE4Editor\Inc\LAb\Enemigo1.generated.h

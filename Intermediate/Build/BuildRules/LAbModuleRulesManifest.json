@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"D:\\SIS457\\LAb\\Source\\LAb\\LAb.Build.cs",
+		"D:\\SIS457\\LAb\\Source\\LAb.Target.cs",
+		"D:\\SIS457\\LAb\\Source\\LAbEditor.Target.cs"
+	],
+	"EngineVersion": "4.27.2"
+}

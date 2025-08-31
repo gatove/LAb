@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "LAb",
+			"Path": "C:\\Users\\USUARIO\\OneDrive\\Desktop\\SIS457\\LAb\\Source\\LAb.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "LAbEditor",
+			"Path": "C:\\Users\\USUARIO\\OneDrive\\Desktop\\SIS457\\LAb\\Source\\LAbEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

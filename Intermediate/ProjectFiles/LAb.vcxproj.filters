@@ -1,0 +1,118 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\LAb.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{7EFAE283-BDC1-43EA-B00F-4CFD6598E071}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\LAb.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\LAbEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <ClInclude Include="..\..\ParedMetal.h" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{E16A653F-6FE5-4E24-9216-EA8E7A2670A8}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\LAb">
+      <UniqueIdentifier>{0104C2FC-C671-4FA7-88F9-6CE061F40330}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\LAb\Enemigo.cpp">
+      <Filter>Source\LAb</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\LAb\Enemigo.h">
+      <Filter>Source\LAb</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\LAb\Enemigo1.cpp">
+      <Filter>Source\LAb</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\LAb\Enemigo1.h">
+      <Filter>Source\LAb</Filter>
+    </ClInclude>
+    <None Include="..\..\Source\LAb\LAb.Build.cs">
+      <Filter>Source\LAb</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\LAb\LAb.cpp">
+      <Filter>Source\LAb</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\LAb\LAb.h">
+      <Filter>Source\LAb</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\LAb\LAbCharacter.cpp">
+      <Filter>Source\LAb</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\LAb\LAbCharacter.h">
+      <Filter>Source\LAb</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\LAb\LAbGameMode.cpp">
+      <Filter>Source\LAb</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\LAb\LAbGameMode.h">
+      <Filter>Source\LAb</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\LAb\Obstaculo.cpp">
+      <Filter>Source\LAb</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\LAb\Obstaculo.h">
+      <Filter>Source\LAb</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\LAb\ObstaculoPared1.cpp">
+      <Filter>Source\LAb</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\LAb\ObstaculoPared1.h">
+      <Filter>Source\LAb</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\LAb\ObstaculoPiso.cpp">
+      <Filter>Source\LAb</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\LAb\ObstaculoPiso.h">
+      <Filter>Source\LAb</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\LAb\ObstaculoTrampa.cpp">
+      <Filter>Source\LAb</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\LAb\ObstaculoTrampa.h">
+      <Filter>Source\LAb</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\LAb\PardedMetal.cpp">
+      <Filter>Source\LAb</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\LAb\PardedMetal.h">
+      <Filter>Source\LAb</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\LAb\PisoCongelado.cpp">
+      <Filter>Source\LAb</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\LAb\PisoCongelado.h">
+      <Filter>Source\LAb</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\LAb\Pisolento.cpp">
+      <Filter>Source\LAb</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\LAb\Pisolento.h">
+      <Filter>Source\LAb</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\LAb\TrampaSierra.cpp">
+      <Filter>Source\LAb</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\LAb\TrampaSierra.h">
+      <Filter>Source\LAb</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
